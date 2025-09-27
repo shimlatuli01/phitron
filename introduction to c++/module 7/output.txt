@@ -1,0 +1,4 @@
+tuli 7 554
+shimla 5 97
+barua 2 55
+akor 6 55
